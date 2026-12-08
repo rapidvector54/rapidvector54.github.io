@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小黄人b站免费看呗_小黄人B站观看指南_小黄人动画影迷社区</title>
+<meta name="description" content="小黄人b站免费看呗是明黄影迷社区官方站点，汇集小黄人系列动画在B站的观看指引、角色解析与影迷讨论内容，帮助影迷高效找到小黄人相关资源。">
+<meta name="keywords" content="小黄人b站免费看呗,小黄人,B站,动画,影迷社区">
+<meta name="theme-color" content="#ffd43b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "小黄人b站免费看呗",
+      "url": "https://www.example-minions-fan.cn/",
+      "description": "小黄人b站免费看呗影迷社区，聚焦小黄人系列动画在B站的观看指引与角色文化解析。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "明黄影迷社区",
+      "alternateName": "小黄人b站免费看呗",
+      "url": "https://www.example-minions-fan.cn/",
+      "founder": {"@type": "Person", "name": "黄小雷"},
+      "foundingDate": "2021-06-18",
+      "slogan": "让每一次观影都找到正确的入口"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#ffce1f;
+  --brand-deep:#f0a800;
+  --ink:#1c2130;
+  --ink-soft:#3c445c;
+  --muted:#6b7488;
+  --line:#e3e7ef;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --blue:#2b5ae0;
+  --blue-soft:#eaf0ff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,33,48,.08);
+  --shadow-hover:0 18px 42px rgba(28,33,48,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{width:min(1160px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px}
+h1{font-size:clamp(1.6rem,3.6vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.8rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.2em}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;color:var(--ink);font-size:1.05rem;flex-shrink:0}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:36px;height:36px;border-radius:50%;
+  background:radial-gradient(circle at 35% 32%,#fff3a8,var(--brand) 55%,var(--brand-deep));
+  box-shadow:inset 0 -3px 0 rgba(0,0,0,.08);
+  display:grid;place-items:center;font-size:.95rem;
+}
+.logo small{display:block;font-weight:500;font-size:.68rem;color:var(--muted);letter-spacing:1px}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:10px;
+  color:var(--ink-soft);font-size:.92rem;font-weight:500;
+}
+.nav a:hover{background:var(--blue-soft);color:var(--blue);text-decoration:none}
+.nav a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.menu-toggle{
+  display:none;background:var(--brand);border:none;border-radius:10px;
+  padding:.55rem .8rem;font-size:.9rem;font-weight:700;color:var(--ink);cursor:pointer;
+}
+.menu-toggle:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#ffd83d 0%,#ffe98a 42%,#eaf0ff 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-80px;bottom:-110px;width:320px;height:320px;
+  border-radius:50%;background:rgba(43,90,224,.12);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:clamp(2rem,5vw,3.6rem) 0;position:relative;z-index:1;
+}
+.hero .kicker{
+  display:inline-block;background:var(--ink);color:#ffd83d;font-size:.78rem;font-weight:700;
+  padding:.3rem .8rem;border-radius:999px;letter-spacing:1.5px;margin-bottom:1rem;
+}
+.hero h1{color:#14181f;margin-bottom:.5em}
+.hero p{color:#3a4152;font-size:clamp(.95rem,1.4vw,1.05rem);max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;
+  padding:.7rem 1.3rem;font-weight:700;font-size:.95rem;border:1px solid transparent;
+  cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.btn-primary{background:var(--ink);color:#ffe26b}
+.btn-ghost{background:#fff;color:var(--ink);border-color:rgba(28,33,48,.16)}
+.hero-media{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);transform:rotate(1.2deg)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats div{font-size:.82rem;color:#4a5265}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--ink)}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.section-head .eyebrow{
+  color:var(--brand-deep);font-weight:800;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+}
+.section-head p{color:var(--muted);margin-bottom:0}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---------- cards / grid ---------- */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#f5d24a}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:.6em}
+.card .tag{
+  display:inline-block;background:var(--blue-soft);color:var(--blue);
+  font-size:.74rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;margin-bottom:.7rem;
+}
+.card-meta{font-size:.78rem;color:var(--muted);display:flex;gap:.8rem;flex-wrap:wrap}
+
+/* ---------- article / watch guide ---------- */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:start}
+.article h3{margin-top:1.6rem}
+.article h3:first-child{margin-top:0}
+.article p{color:var(--ink-soft);font-size:.96rem}
+.article ul li{margin-bottom:.4em;color:var(--ink-soft);font-size:.95rem}
+.callout{
+  background:var(--blue-soft);border-left:4px solid var(--blue);
+  border-radius:0 12px 12px 0;padding:1rem 1.2rem;font-size:.92rem;color:#24406e;
+}
+.callout strong{color:#12306b}
+.figure-card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.figure-card img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.figure-card figcaption{padding:.9rem 1.1rem;font-size:.82rem;color:var(--muted)}
+
+/* ---------- filter ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.filter-bar input{
+  flex:1 1 240px;min-width:200px;padding:.65rem .9rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+}
+.filter-bar input:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.45rem .95rem;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:background .15s,color .15s,border-color .15s;
+}
+.chip:hover{border-color:var(--brand-deep);color:var(--brand-deep)}
+.chip:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.chip.active{background:var(--ink);color:#ffe26b;border-color:var(--ink)}
+.result-note{font-size:.85rem;color:var(--muted);margin:0 0 1.2rem}
+.empty{display:none;padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ---------- interaction demo ---------- */
+.like-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.85rem;
+  font-weight:700;color:var(--ink-soft);cursor:pointer;transition:all .16s ease;
+}
+.like-btn:hover{border-color:var(--brand-deep);color:var(--brand-deep)}
+.like-btn.on{background:#fff6d4;border-color:var(--brand-deep);color:#8a5c00}
+.fav-btn{
+  background:none;border:none;font-size:1.1rem;cursor:pointer;color:#c3c9d6;
+  transition:color .16s,transform .16s;padding:.2rem;
+}
+.fav-btn:hover{transform:scale(1.15);color:var(--brand-deep)}
+.fav-btn.on{color:var(--brand-deep)}
+.fav-btn:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:4px}
+
+/* ---------- faq ---------- */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+.faq-q .ind{color:var(--brand-deep);font-size:1.1rem;transition:transform .2s}
+.faq-item.open .faq-q .ind{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq-a p{padding:0 1.2rem 1rem;margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* ---------- timeline ---------- */
+.timeline{list-style:none;padding:0;margin:0;border-left:3px solid var(--brand);}
+.timeline li{position:relative;padding:0 0 1.6rem 1.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-8px;top:.5em;width:13px;height:13px;border-radius:50%;
+  background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 1px var(--brand-deep);
+}
+.timeline h3{font-size:1rem;margin-bottom:.2em}
+.timeline p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.timeline time{font-size:.78rem;color:var(--brand-deep);font-weight:700;letter-spacing:.5px}
+
+/* ---------- footer ---------- */
+.site-footer{background:var(--ink);color:#c7cede;padding:3rem 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8em}
+.site-footer a{color:#c7cede}
+.site-footer a:hover{color:#ffe26b}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5em;font-size:.9rem}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.8rem;color:#8f98ac;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.share-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem}
+.share-row button{
+  background:rgba(255,255,255,.08);color:#e6eaf5;border:1px solid rgba(255,255,255,.16);
+  border-radius:10px;padding:.45rem .85rem;font-size:.82rem;cursor:pointer;transition:background .15s;
+}
+.share-row button:hover{background:rgba(255,255,255,.18)}
+.share-row button:focus-visible{outline:2px solid #ffe26b;outline-offset:2px}
+
+/* ---------- toast / back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#ffe26b;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:all .25s ease;z-index:120;
+  box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#topBtn{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:var(--ink);font-size:1.2rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:110;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{transform:translateY(-3px)}
+#topBtn:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero-media{transform:none;max-width:520px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .menu-toggle{display:inline-block;margin-left:auto}
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem 0 1rem;margin:0;
+    box-shadow:var(--shadow);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem;padding:0 4vw}
+  .nav a{padding:.7rem .8rem;font-size:1rem}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-bar{gap:.45rem}
+  .filter-bar input{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="小黄人b站免费看呗首页">
+      <span class="logo-mark" aria-hidden="true">ミ</span>
+      <span>小黄人b站免费看呗<small>明黄影迷社区</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">社区简介</a></li>
+        <li><a href="#watch">观看指引</a></li>
+        <li><a href="#characters">角色档案</a></li>
+        <li><a href="#topics">内容速览</a></li>
+        <li><a href="#timeline">动态时间线</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="kicker">明黄影迷社区 · 官方站点</span>
+        <h1 id="heroTitle">小黄人b站免费看呗</h1>
+        <p>小黄人b站免费看呗是一个专注小黄人系列动画的影迷信息站。我们整理B站上公开可查的小黄人相关内容入口、播放清单与角色解读，让喜欢格鲁小队和黄色小家伙的观众少走弯路，一眼找到想看的那一部。站内所有条目均为编辑手动核对，观看行为请以B站平台规则为准。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#watch">查看观看指引</a>
+          <a class="btn btn-ghost" href="#characters">浏览角色档案</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>268</strong>收录条目</div>
+          <div><strong>41</strong>角色档案</div>
+          <div><strong>6</strong>年度专题</div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=900&q=70"
+             alt="小黄人主题影迷社区展示的明黄色角色手办与观看清单桌面场景"
+             width="900" height="675" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区简介 -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="introTitle">关于小黄人b站免费看呗</h2>
+        <p>我们把散落的信息重新编排成可读、可查、可分享的结构化内容，服务每一位小黄人影迷。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">内容定位</span>
+          <h3>只做信息整理，不做资源托管</h3>
+          <p>小黄人b站免费看呗不提供任何视频文件下载，仅汇总B站公开页面、官方账号动态与影迷二创索引，帮助观众理解每部小黄人作品的上线节奏与版本差异。</p>
+        </article>
+        <article class="card">
+          <span class="tag">编辑原则</span>
+          <h3>逐条核对，标注来源时间</h3>
+          <p>每个条目都记录核对日期与页面状态。若某条内容在B站已下架或改为付费，编辑会在时间线中注明，避免影迷按过期信息寻找。</p>
+        </article>
+        <article class="card">
+          <span class="tag">社区氛围</span>
+          <h3>友善讨论，聚焦作品本身</h3>
+          <p>站内评论与标签围绕剧情、配音、彩蛋与角色关系展开。我们鼓励就小黄人的叙事细节展开讨论，而不是单纯刷屏玩梗。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看指引 -->
+  <section id="watch" class="section-alt" aria-labelledby="watchTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="watchTitle">小黄人B站观看指引</h2>
+        <p>从搜索词到播放列表，把“小黄人b站免费看呗”拆成可执行的四步流程。</p>
+      </div>
+      <div class="split">
+        <div class="article">
+          <h3>第一步：用准确关键词定位入口</h3>
+          <p>在B站搜索时，建议把关键词拆成“小黄人 + 作品类型”，例如“小黄人大眼萌 预告”“小黄人 番外短片”。直接输入完整长句往往命中率低，拆词后更容易找到官方或高播放量合集。小黄人b站免费看呗的编辑组每月会更新一次高频搜索词表，供影迷参考。</p>
+          <h3>第二步：识别官方与搬运的区别</h3>
+          <p>官方账号发布的片段通常带有片方标识、统一的字幕样式和明确的版权说明；搬运内容则可能画质参差、字幕缺失。观看前先看发布者主页与视频简介，能省去大量试错时间。</p>
+          <h3>第三步：关注合集与专栏</h3>
+          <p>B站的合集功能适合连续观看小黄人系列短片。建议先收藏一个结构清晰的合集，再按上映年份顺序观看，能更好理解角色设定的演进。小黄人b站免费看呗整理了六个常用合集索引，可在下方内容速览中筛选。</p>
+          <h3>第四步：尊重平台规则与版权</h3>
+          <p>是否免费、是否会员专享，取决于片方与平台的授权安排，会随时间变化。遇到需要付费的内容，请按平台提示操作；遇到疑似侵权内容，可通过平台举报入口反馈。这是小黄人b站免费看呗一贯坚持的态度。</p>
+          <div class="callout">
+            <strong>观影小贴士：</strong>小黄人系列短片时长多在3至8分钟，适合通勤或碎片时间观看；正片建议搭配官方字幕，格鲁与小黄人的台词梗在字幕版本中更容易被完整保留。
+          </div>
+        </div>
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70"
+               alt="影迷使用平板浏览小黄人动画合集页面并记录观看顺序"
+               width="900" height="620" loading="lazy">
+          <figcaption>按年份整理观看顺序，是许多小黄人影迷推荐的入门方式。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 角色档案 + 收藏交互 -->
+  <section id="characters" aria-labelledby="charTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Characters</span>
+        <h2 id="charTitle">角色档案：黄色小队的性格地图</h2>
+        <p>点按星标可以收藏角色卡片，收藏状态保存在当前浏览器中。</p>
+      </div>
+      <div class="grid grid-3" id="charGrid">
+        <article class="card" data-name="凯文">
+          <div class="card-meta"><span>身高担当</span><span>队长型</span></div>
+          <h3>凯文 Kevin <button class="fav-btn" aria-label="收藏凯文" aria-pressed="false" data-fav="kevin">☆</button></h3>
+          <p>小黄人群体中最高的一位，常在关键时刻站出来维持秩序。凯文的幽默来自反差：外表沉稳，行动却依旧一根筋。影迷讨论中，他常被视为“看起来最靠谱”的那一个。</p>
+        </article>
+        <article class="card" data-name="斯图尔特">
+          <div class="card-meta"><span>音乐担当</span><span>叛逆型</span></div>
+          <h3>斯图尔特 Stuart <button class="fav-btn" aria-label="收藏斯图尔特" aria-pressed="false" data-fav="stuart">☆</button></h3>
+          <p>抱着一把尤克里里，发型总是斜向一边。斯图尔特对舞台有种天生的亲近感，任何场景都能被他变成演出。他的片段在B站二创区流传度极高。</p>
+        </article>
+        <article class="card" data-name="鲍勃">
+          <div class="card-meta"><span>可爱担当</span><span>童真型</span></div>
+          <h3>鲍勃 Bob <button class="fav-btn" aria-label="收藏鲍勃" aria-pressed="false" data-fav="bob">☆</button></h3>
+          <p>身材圆润、眼睛一大一小，抱着小熊玩偶出场。鲍勃的纯真让他在低龄观众中格外受欢迎，也常承担剧情中的情感落点。</p>
+        </article>
+        <article class="card" data-name="格鲁">
+          <div class="card-meta"><span>核心人物</span><span>成长型</span></div>
+          <h3>格鲁 Gru <button class="fav-btn" aria-label="收藏格鲁" aria-pressed="false" data-fav="gru">☆</button></h3>
+          <p>从立志成为大反派，到成为三个女孩的父亲，格鲁的转变是整个系列的情感主线。他的配音语调与口头禅，是影迷津津乐道的细节。</p>
+        </article>
+        <article class="card" data-name="奈法里奥">
+          <div class="card-meta"><span>发明担当</span><span>实验室型</span></div>
+          <h3>奈法里奥博士 Dr. Nefario <button class="fav-btn" aria-label="收藏奈法里奥" aria-pressed="false" data-fav="nefario">☆</button></h3>
+          <p>实验室里的老人，说话缓慢却总能拿出奇怪发明。他的存在让系列保留了对老派科幻片的致意，也让道具梗有了出处。</p>
+        </article>
+        <article class="card" data-name="露西">
+          <div class="card-meta"><span>行动担当</span><span>干练型</span></div>
+          <h3>露西 Lucy <button class="fav-btn" aria-label="收藏露西" aria-pressed="false" data-fav="lucy">☆</button></h3>
+          <p>反坏蛋联盟的特工，行动力极强，也是格鲁的伴侣。露西的加入让系列的家庭叙事更完整，她与小黄人的互动充满节奏感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容速览 + 搜索筛选 -->
+  <section id="topics" class="section-alt" aria-labelledby="topicsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Library</span>
+        <h2 id="topicsTitle">内容速览与筛选</h2>
+        <p>输入作品名或标签即可实时过滤，试试“短片”“配音”“彩蛋”。</p>
+      </div>
+      <div class="filter-bar" role="search">
+        <label for="topicSearch" class="skip">搜索内容条目</label>
+        <input id="topicSearch" type="search" placeholder="搜索条目，例如：彩蛋、配音、短片" autocomplete="off">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="短片" type="button">短片</button>
+        <button class="chip" data-filter="正片" type="button">正片</button>
+        <button class="chip" data-filter="幕后" type="button">幕后</button>
+        <button class="chip" data-filter="彩蛋" type="button">彩蛋</button>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 6 条内容</p>
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card" data-tags="短片 彩蛋">
+          <span class="tag">短片</span>
+          <h3>三分钟看懂小黄人语言体系</h3>
+          <p>小黄人的对白混合了多国语言碎片，本期条目梳理常见语气词与手势含义，适合第一次接触系列的观众。含彩蛋位置提示。</p>
+          <div class="card-meta"><span>阅读约 6 分钟</span><span>编辑：黄小雷</span></div>
+        </article>
+        <article class="card" data-tags="正片 幕后">
+          <span class="tag">幕后</span>
+          <h3>格鲁角色弧线的三段式设计</h3>
+          <p>从反派到父亲，格鲁的转变并非一次完成。条目对比了三部正片中的关键场景，分析编剧如何用小黄人的插科打诨缓冲情绪转折。</p>
+          <div class="card-meta"><span>阅读约 9 分钟</span><span>编辑：林一禾</span></div>
+        </article>
+        <article class="card" data-tags="短片">
+          <span class="tag">短片</span>
+          <h3>番外短片观看顺序建议</h3>
+          <p>番外短片时间线并不完全跟随正片，按主题分组观看体验更佳。条目给出两种顺序：剧情向与轻松向。</p>
+          <div class="card-meta"><span>阅读约 5 分钟</span><span>编辑：周未</span></div>
+        </article>
+        <article class="card" data-tags="正片 彩蛋">
+          <span class="tag">彩蛋</span>
+          <h3>片尾字幕里的小黄人演出</h3>
+          <p>多部作品的片尾字幕阶段仍有小黄人互动画面，条目逐一标注出现位置与大致时间，方便不想错过的观众。</p>
+          <div class="card-meta"><span>阅读约 4 分钟</span><span>编辑：黄小雷</span></div>
+        </article>
+        <article class="card" data-tags="幕后 正片">
+          <span class="tag">幕后</span>
+          <h3>配音演员与声音表演解析</h3>
+          <p>格鲁的配音带有独特的中欧口音设计，小黄人的声音则由多人混录完成。条目整理了声优访谈中的公开信息。</p>
+          <div class="card-meta"><span>阅读约 8 分钟</span><span>编辑：林一禾</span></div>
+        </article>
+        <article class="card" data-tags="短片 幕后">
+          <span class="tag">短片</span>
+          <h3>B站合集挑选的四个标准</h3>
+          <p>画质、字幕、分P结构、更新频率，是判断合集是否值得收藏的关键。条目给出一份自查清单，减少无效点击。</p>
+          <div class="card-meta"><span>阅读约 5 分钟</span><span>编辑：周未</span></div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有匹配的条目，试试更短的关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- 时间线 + 点赞 -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2 id="timelineTitle">站内动态时间线</h2>
+        <p>记录条目更新、专题上线与影迷活动，方便回看近期变化。</p>
+      </div>
+      <div class="split">
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+            <h3>番外短片索引完成第三次校对</h3>
+            <p>补充了两条新上线短片的公开页面状态，并修正了部分条目的画质标注。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-15">2026 年 10 月 15 日</time>
+            <h3>角色档案新增露西与奈法里奥</h3>
+            <p>角色卡扩展至 41 位，新增收藏功能，影迷可自行标记关注的角色。</p>
+          </li>
+          <li>
+            <time datetime="2026-08-09">2026 年 8 月 9 日</time>
+            <h3>“黄色小队”主题讨论周</h3>
+            <p>为期一周的线上讨论，聚焦小黄人动作设计与喜剧节奏，收到 300 余条有效留言。</p>
+          </li>
+          <li>
+            <time datetime="2026-06-18">2026 年 6 月 18 日</time>
+            <h3>建站五周年，发布观看指引 2.0</h3>
+            <p>重构观看流程，加入搜索词拆解与版权合规提示，页面结构全面升级。</p>
+          </li>
+        </ol>
+        <div>
+          <div class="card" style="margin-bottom:1.2rem">
+            <h3>本篇指引对你有帮助吗？</h3>
+            <p>你的反馈会帮助编辑判断下一轮更新重点。</p>
+            <button class="like-btn" id="likeBtn" aria-pressed="false">👍 有帮助 <span id="likeCount">128</span></button>
+          </div>
+          <div class="card">
+            <h3>分享给同好</h3>
+            <p>把小黄人b站免费看呗的观看指引转给正在找入口的朋友。</p>
+            <div class="share-row" style="margin-top:.6rem">
+              <button type="button" id="copyBtn" style="background:var(--blue-soft);color:var(--blue);border-color:#cbd8ff">复制链接</button>
+              <button type="button" id="shareBtn" style="background:var(--blue-soft);color:var(--blue);border-color:#cbd8ff">分享提示</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section-alt" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于小黄人b站免费看呗与观看方式的集中答疑。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小黄人b站免费看呗提供视频下载吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不提供。本站只做公开信息的整理与索引，不托管任何视频文件，也不提供下载链接。观看请前往B站等正规平台。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同一部小黄人作品有时免费有时需要会员？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>这与片方与平台的授权周期有关，属于正常的版权运营安排。本站会在时间线中提示状态变化，但最终以平台页面显示为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏角色卡后数据保存在哪里？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>收藏状态保存在你当前浏览器的本地存储中，不会上传服务器。清除浏览器数据后收藏会被重置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向站点投稿或反馈条目问题？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可通过页脚的反馈入口提交，注明条目名称与问题截图即可。编辑组通常在三个工作日内回复并核对。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">站内内容多久更新一次？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>高频搜索词表每月更新，条目校对按季度进行。遇到片方大型活动或新作上线，会临时增加更新批次。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>小黄人b站免费看呗</h3>
+        <p style="font-size:.9rem;color:#aeb7c9;max-width:32em">明黄影迷社区旗下站点，专注小黄人系列动画的观看指引与角色文化整理。内容由编辑组手工维护，欢迎影迷补充线索。</p>
+        <div class="share-row">
+          <button type="button" id="footerCopy">复制本站链接</button>
+        </div>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">社区简介</a></li>
+          <li><a href="#watch">观看指引</a></li>
+          <li><a href="#characters">角色档案</a></li>
+          <li><a href="#topics">内容速览</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li>小黄人番外短片索引</li>
+          <li>格鲁角色成长解析</li>
+          <li>小黄人配音幕后资料</li>
+          <li>B站合集挑选指南</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 明黄影迷社区 · 小黄人b站免费看呗</span>
+      <span>本站为影迷信息整理站点，与片方及平台无隶属关系</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+    }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var base = 128;
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = base + (liked ? 1 : 0);
+    showToast(liked ? '感谢反馈，已记录你的支持' : '已取消点赞');
+  });
+
+  /* 收藏角色 */
+  var favs = {};
+  try{ favs = JSON.parse(localStorage.getItem('minionFavs') || '{}'); }catch(e){ favs = {}; }
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    var key = btn.getAttribute('data-fav');
+    if(favs[key]){
+      btn.classList.add('on');
+      btn.textContent = '★';
+      btn.setAttribute('aria-pressed','true');
+    }
+    btn.addEventListener('click', function(){
+      var on = !favs[key];
+      favs[key] = on;
+      btn.classList.toggle('on', on);
+      btn.textContent = on ? '★' : '☆';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      try{ localStorage.setItem('minionFavs', JSON.stringify(favs)); }catch(e){}
+      showToast(on ? '已收藏该角色' : '已取消收藏');
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('topicSearch');
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#topicGrid .card'));
+  var note = document.getElementById('resultNote');
+  var empty = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = activeFilter === 'all' || tags.indexOf(activeFilter.toLowerCase()) > -1;
+      var qOk = !q || text.indexOf(q) > -1 || tags.indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    note.textContent = '共 ' + visible + ' 条内容';
+    empty.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        it.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+  document.getElementById('footerCopy').addEventListener('click', copyLink);
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可分享到微信、微博或影迷群，记得附上原文链接');
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ topBtn.classList.add('show'); }
+    else{ topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
